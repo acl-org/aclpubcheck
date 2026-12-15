@@ -1,8 +1,15 @@
 # ACL pubcheck
 
-ACL pubcheck automatically detects common formatting problems in papers using the LaTeX style files for ACL venues, including font errors, author formatting errors, margin violations, outdated citations, and other issues.
+ACL pubcheck automatically detects common formatting problems in **camera-ready papers** using the LaTeX style files for ACL venues, including font errors, author formatting errors, margin violations, outdated citations, and other issues.
 
-If you are preparing a paper for an ACL venue, we strongly recommend running ACL pubcheck before submission and again before uploading the camera-ready version. Fixing formatting problems in advance helps both authors and publication chairs.
+The tool is designed to help authors and publication chairs ensure that accepted papers comply with the venue's formatting guidelines before publication.
+
+> [!IMPORTANT]
+> ACL pubcheck is designed for **camera-ready papers, not review submissions (e.g., ARR submissions)**.
+>
+> PDFs compiled in review mode contain line numbers in the margins. These line numbers will be detected as margin violations, resulting in spurious formatting errors.
+>
+> If you want to check your paper before submission, compile a separate PDF in final (non-review) mode for the sole purpose of running ACL pubcheck.
 
 ## Check your paper
 
